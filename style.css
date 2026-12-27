@@ -214,3 +214,4 @@ code.cmd {
 .tex-fig img, .tex-icon { image-rendering: pixelated; }
 .tex-fig figcaption { color: var(--muted); font-size: .85rem; margin-top: 6px; }
 .tex-icon { vertical-align: middle; }
+.film { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 6px; background: #000; margin: 0 0 14px; }
