@@ -203,43 +203,14 @@ code.cmd {
   .gallery .shot.half { grid-column: span 3; }
 }
 
-/* guide: steps, style list, little drawings */
+/* guide */
 .guide h3 { margin: 1.6em 0 .6em; color: var(--gold); }
 .steps { margin: 0 0 1em; padding-left: 1.4em; }
 .steps li { margin-bottom: .5em; max-width: 72ch; }
 .steps li::marker { color: var(--gold); font-weight: 600; }
 .tags { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .tags li { background: var(--bg-2); border: 1px solid var(--line); border-radius: 4px; padding: 2px 10px; font-size: .9rem; }
-.diagram { margin: 0 0 1.4em; }
-.diagram figcaption, .clip figcaption { color: var(--muted); font-size: .85rem; margin-top: 8px; max-width: 72ch; }
-
-.build-rune { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
-.build-rune .stack { display: flex; flex-direction: column; }
-.blk { width: 120px; height: 64px; display: flex; align-items: center; justify-content: center; text-align: center;
-  font-size: .8rem; font-weight: 600; border: 2px solid rgba(0,0,0,.35); }
-.blk.lodestone { background: #8d8f93; color: #1b1c1e; }
-.blk.diamond { background: #5fd6cf; color: #0e3b38; }
-.build-rune .arrow { font-size: 1.6rem; color: var(--gold); }
-.build-rune .result { border: 1px dashed var(--gold); border-radius: 6px; padding: 18px 16px; font-size: .9rem; }
-
-.grid9 { display: grid; grid-template-columns: repeat(9, minmax(0, 52px)); gap: 3px; background: #c6c6c6;
-  padding: 6px; border-radius: 4px; width: max-content; max-width: 100%; }
-.slot { aspect-ratio: 1; display: flex; align-items: center; justify-content: center; text-align: center;
-  font-size: .58rem; line-height: 1.1; color: #fff; background: #8b8b8b; border: 2px solid; border-color: #373737 #fff #fff #373737; overflow: hidden; }
-.slot.ctl { background: #6c4f8c; }
-.slot.divider { grid-column: 1 / -1; aspect-ratio: auto; padding: 6px; background: #d9739f; font-size: .75rem; }
-.slot.dest { background: #8b8b8b; }
-.slot.rune, .slot.folder, .slot.fav { background: #6f7a86; }
-.slot.fav { color: var(--splash); font-size: .9rem; }
-
-.shelf { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; max-width: 420px; background: #6b4a2b;
-  border: 6px solid #4a321c; }
-.shelf .spot { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 6px;
-  min-height: 110px; padding: 10px 6px; border-right: 4px solid #4a321c; background: #7c5733; }
-.shelf .spot:last-child { border-right: 0; }
-.shelf .item { font-size: .85rem; font-weight: 600; }
-.shelf .tag { font-size: .75rem; background: rgba(0,0,0,.45); padding: 1px 8px; border-radius: 3px; }
-.shelf .tag.soldout { color: #ff9b9b; }
-
-.clip { margin: 0 0 1.2em; }
-.clip video { display: block; width: 100%; max-width: 420px; border-radius: 6px; border: 1px solid var(--line); background: #8ec5ff; }
+.tex-fig { margin: 0 0 1em; }
+.tex-fig img, .tex-icon { image-rendering: pixelated; }
+.tex-fig figcaption { color: var(--muted); font-size: .85rem; margin-top: 6px; }
+.tex-icon { vertical-align: middle; }

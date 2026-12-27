@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Pixelify+Sans:wght@500&display=swap" rel="stylesheet">
 <link rel="icon" href="favicon.png">
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 <header>
@@ -41,7 +41,6 @@
       <ul class="howto">
           <li>Join with <code class="cmd">queerverse.net</code> on Java Edition 26.4.</li>
           <li>Set your pronouns with <code class="cmd">/pronouns she/they</code> (or whatever yours are). They show when people hover your name in chat and in the tab list.</li>
-          <li>Pick a pride flag for your name with <code class="cmd">/namecolor</code>. Your name gets that flag's colors in chat and in the tab list.</li>
           <li>Check out your profile card with <code class="cmd">/profile</code>. Click it to add a little bio, or use <code class="cmd">/profile bio your text here</code>. <code class="cmd">/profile Name</code> shows someone else's.</li>
           <li>Want to build away from spawn? <code class="cmd">/rtp</code> drops you somewhere random in the wild.</li>
           <li>Say hi when someone new joins! You get a little sparkle for it.</li>
@@ -65,11 +64,10 @@
       <h2>Gaterunes (fast travel)</h2>
       <p class="lead">Our own way to travel. Build a rune stone at your base and you can teleport between your runes and the ones your friends made.</p>
       <h3>Making one</h3>
-      <div class="diagram build-rune" aria-hidden="true">
-        <div class="stack"><span class="blk lodestone">Lodestone</span><span class="blk diamond">Diamond block</span></div>
-        <span class="arrow">&rarr;</span>
-        <div class="result">Your gaterune stone</div>
-      </div>
+      <figure class="tex-fig">
+        <img src="images/tex/rune-recipe.png" alt="A lodestone on top of a diamond block" width="128">
+        <figcaption>Lodestone on top, diamond block under it.</figcaption>
+      </figure>
       <ol class="steps">
           <li>Find a spot at your base. You need to be allowed to build there.</li>
           <li>Put down a <b>diamond block</b>.</li>
@@ -90,10 +88,7 @@
           <li>Went to the wrong place? <code class="cmd">/back</code> takes you back to where you left from.</li>
       </ul>
       <h3>The travel menu</h3>
-      <figure class="diagram menu-grid">
-        <div class="grid9"><span class="slot ctl">Sort</span><span class="slot ctl">Filter</span><span class="slot ctl">Search</span><span class="slot ctl">Style</span><span class="slot ctl">You are here</span><span class="slot ctl">Settings</span><span class="slot ctl">New folder</span><span class="slot ctl">Journal</span><span class="slot ctl">Help</span><span class="slot divider">Your destinations</span><span class="slot dest fav">&#9733;</span><span class="slot dest fav">&#9733;</span><span class="slot dest folder">Folder</span><span class="slot dest rune">Rune</span><span class="slot dest rune">Rune</span><span class="slot dest rune">Rune</span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot ctl">&larr; Page</span><span class="slot ctl"></span><span class="slot ctl"></span><span class="slot ctl"></span><span class="slot ctl">Back</span><span class="slot ctl"></span><span class="slot ctl"></span><span class="slot ctl"></span><span class="slot ctl">Page &rarr;</span></div>
-        <figcaption>How the travel menu is laid out. The top row is buttons, then the pink row, then your runes and folders (favorites first), then pages at the bottom.</figcaption>
-      </figure>
+      <p>The top row has the buttons, under that are your runes and folders (favorites first), and the pages are at the bottom.</p>
       <ul class="howto">
           <li><b>Sort</b> lets you pick the order, like A to Z, closest first, or oldest/newest discovered. It remembers your choice.</li>
           <li><b>Filter</b> and <b>Search</b> help when you know a lot of runes. <b>Folders</b> keep them tidy, and favorites always stay at the top.</li>
@@ -109,14 +104,6 @@
     <div class="wrap">
       <h2>Shops</h2>
       <p class="lead">Our own shops. Put one on any shelf and sell your stuff, even while you're offline.</p>
-      <figure class="diagram shelf-demo">
-        <div class="shelf">
-          <div class="spot"><span class="item">Oak logs</span><span class="tag">4 for $10</span></div>
-          <div class="spot"><span class="item">Cake</span><span class="tag">$25</span></div>
-          <div class="spot"><span class="item">Elytra</span><span class="tag soldout">Sold out</span></div>
-        </div>
-        <figcaption>A shop shelf from the front. Each of the 3 spots shows the item it sells, with a little price tag under it.</figcaption>
-      </figure>
       <h3>Opening a shop</h3>
       <ol class="steps">
           <li>Place a shelf on your own land.</li>
@@ -151,7 +138,7 @@
     <div class="wrap">
       <h2>Money and the bank</h2>
       <p class="uses">Plugin: <a href="https://essentialsx.net/" target="_blank" rel="noopener">EssentialsX</a></p>
-      <p class="lead">Money is backed by raw gold, so it's always worth something.</p>
+      <p class="lead"><img class="tex-icon" src="images/tex/raw_gold.png" alt="" width="32" height="32"> Money is backed by raw gold, so it's always worth something.</p>
       <ul class="howto">
           <li><code class="cmd">/bank</code> turns your raw gold into money, and money back into raw gold. One raw gold is $10.</li>
           <li><code class="cmd">/money</code> shows how much you have, <code class="cmd">/pay Name 50</code> sends someone money, and <code class="cmd">/baltop</code> shows who has the most.</li>
@@ -163,10 +150,6 @@
     <div class="wrap">
       <h2>King Ozzy</h2>
       <p class="lead">The king of the server. Bring him gold.</p>
-      <figure class="clip">
-        <video src="video/ozzy.mp4" poster="video/ozzy.jpg" autoplay muted loop playsinline></video>
-        <figcaption>King Ozzy looking around</figcaption>
-      </figure>
       <ul class="howto">
           <li>Ozzy is my cat, and I built him block by block. When you come close he turns his head to look at you, and every now and then he slaps his tail.</li>
           <li>The floating book in front of him opens <b>King Ozzy's Treasury</b>. Offer raw gold there and you get money for it, same rate as the bank.</li>
@@ -179,7 +162,7 @@
       <h2>Artisan's Chisel (decorations)</h2>
       <p class="lead">Turn any block or item into a decoration you can move, turn and resize.</p>
       <ul class="howto">
-          <li>Craft it with an <b>amethyst shard + a stick</b>.</li>
+          <li>Craft it with an <b>amethyst shard + a stick</b>. <img class="tex-icon" src="images/tex/amethyst_shard.png" alt="Amethyst shard" width="32" height="32"> + <img class="tex-icon" src="images/tex/stick.png" alt="Stick" width="32" height="32"></li>
           <li>Hold the chisel in your main hand and a block or item in your off hand, then right-click a surface. It becomes a decoration.</li>
           <li>Right-click a decoration to grab it. Hold right-click on an arrow to move it, on a ring to turn it, or on the white cube to resize it (from tiny up to 5 blocks big). Let go to place it. Sneak for bigger moves or finer turns, and left-click to undo.</li>
           <li>Sneak + right-click a decoration for its menu: exact turns, size, full brightness or remove.</li>
