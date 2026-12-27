@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Pixelify+Sans:wght@500&display=swap" rel="stylesheet">
 <link rel="icon" href="favicon.png">
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 <header>
@@ -30,7 +30,7 @@
   <div class="wrap">
     <h1>Guide</h1>
     <p>Everything you can do on the server and how to do it.</p>
-    <nav class="toc"><a href="#start">Getting started</a><a href="#land">Claiming land</a><a href="#gaterunes">Gaterunes (fast travel)</a><a href="#chisel">Artisan's Chisel (decorations)</a><a href="#villagers">Carrying mobs</a><a href="#ozzy">King Ozzy</a><a href="#shops">QueerShop (player shops)</a><a href="#money">Money and the bank</a><a href="#shulkers">Shulker boxes</a><a href="#mining">Trees and ores</a><a href="#wood">Cutting wood</a><a href="#flying">Happy ghasts</a><a href="#litematica">Litematica</a><a href="#sleep">Sleeping</a><a href="#handy">Handy commands</a><a href="#extras">Extras</a></nav>
+    <nav class="toc"><a href="#start">Getting started</a><a href="#land">Claiming land</a><a href="#gaterunes">Gaterunes</a><a href="#shops">Shops</a><a href="#money">Money and the bank</a><a href="#ozzy">King Ozzy</a><a href="#chisel">Artisan's Chisel</a><a href="#villagers">Carrying mobs</a><a href="#shulkers">Shulker boxes</a><a href="#mining">Trees and ores</a><a href="#wood">Cutting wood</a><a href="#snow">Snow</a><a href="#flying">Happy ghasts</a><a href="#litematica">Litematica</a><a href="#sleep">Sleeping</a><a href="#handy">Handy commands</a><a href="#extras">Extras</a></nav>
   </div>
 </section>
 <main>
@@ -39,8 +39,9 @@
       <h2>Getting started</h2>
       <p class="lead">First time on? Do these and you're good.</p>
       <ul class="howto">
-          <li>Join with <code class="cmd">queerverse.net</code> on Java Edition 26.3.</li>
+          <li>Join with <code class="cmd">queerverse.net</code> on Java Edition 26.4.</li>
           <li>Set your pronouns with <code class="cmd">/pronouns she/they</code> (or whatever yours are). They show when people hover your name in chat and in the tab list.</li>
+          <li>Pick a pride flag for your name with <code class="cmd">/namecolor</code>. Your name gets that flag's colors in chat and in the tab list.</li>
           <li>Check out your profile card with <code class="cmd">/profile</code>. Click it to add a little bio, or use <code class="cmd">/profile bio your text here</code>. <code class="cmd">/profile Name</code> shows someone else's.</li>
           <li>Want to build away from spawn? <code class="cmd">/rtp</code> drops you somewhere random in the wild.</li>
           <li>Say hi when someone new joins! You get a little sparkle for it.</li>
@@ -62,14 +63,114 @@
   <section class="block guide" id="gaterunes">
     <div class="wrap">
       <h2>Gaterunes (fast travel)</h2>
-      <p class="lead">Our own way to travel. Build a rune stone at your base and you can teleport between your runes.</p>
+      <p class="lead">Our own way to travel. Build a rune stone at your base and you can teleport between your runes and the ones your friends made.</p>
+      <h3>Making one</h3>
+      <div class="diagram build-rune" aria-hidden="true">
+        <div class="stack"><span class="blk lodestone">Lodestone</span><span class="blk diamond">Diamond block</span></div>
+        <span class="arrow">&rarr;</span>
+        <div class="result">Your gaterune stone</div>
+      </div>
+      <ol class="steps">
+          <li>Find a spot at your base. You need to be allowed to build there.</li>
+          <li>Put down a <b>diamond block</b>.</li>
+          <li>Put a <b>lodestone</b> on top of it. Both blocks turn into a rune stone that faces you.</li>
+          <li>Right-click it to open the menu and give it a name.</li>
+      </ol>
       <ul class="howto">
-          <li>Place a <b>lodestone on top of a diamond block</b>. It turns into a gaterune stone.</li>
-          <li>Right-click a rune to open the travel menu. Right-clicking someone else's rune attunes you to it, so you can travel there too.</li>
-          <li><code class="cmd">/gaterunes</code> opens your runes from anywhere, and <code class="cmd">/gaterunes journal</code> shows your milestones.</li>
-          <li>In the menu you can rename your rune, pick one of the styles (pride flags, cherry torii gate, amethyst geode and lots more), sort them into folders and pick favorites. Some styles only show up during their season.</li>
-          <li>Travel has a 3 second warm-up and a short cooldown. You can have up to 5 runes.</li>
-          <li>To pick it back up, hit your own rune three times quickly and you get both blocks back.</li>
+          <li>You can have up to 5 runes.</li>
+          <li>To pick it back up, hit your own rune three times quickly and you get both blocks back. Nobody else can break it.</li>
+          <li>Beacon beams go right through runes, so you can put a beacon under one.</li>
+      </ul>
+      <h3>Traveling</h3>
+      <ul class="howto">
+          <li>Right-click someone else's rune once to <b>attune</b> to it. After that it shows up in your travel menu, so you can go there too.</li>
+          <li>Open the menu by right-clicking any rune, or from anywhere with <code class="cmd">/gaterunes</code>.</li>
+          <li>Click a rune in the menu and stand still for 2 seconds while the path opens. Then you're there. There's a 10 second wait before your next trip.</li>
+          <li>Know the name? <code class="cmd">/gaterune Name</code> takes you straight there from anywhere. Tab finishes the name for you.</li>
+          <li>Went to the wrong place? <code class="cmd">/back</code> takes you back to where you left from.</li>
+      </ul>
+      <h3>The travel menu</h3>
+      <figure class="diagram menu-grid">
+        <div class="grid9"><span class="slot ctl">Sort</span><span class="slot ctl">Filter</span><span class="slot ctl">Search</span><span class="slot ctl">Style</span><span class="slot ctl">You are here</span><span class="slot ctl">Settings</span><span class="slot ctl">New folder</span><span class="slot ctl">Journal</span><span class="slot ctl">Help</span><span class="slot divider">Your destinations</span><span class="slot dest fav">&#9733;</span><span class="slot dest fav">&#9733;</span><span class="slot dest folder">Folder</span><span class="slot dest rune">Rune</span><span class="slot dest rune">Rune</span><span class="slot dest rune">Rune</span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot dest"></span><span class="slot ctl">&larr; Page</span><span class="slot ctl"></span><span class="slot ctl"></span><span class="slot ctl"></span><span class="slot ctl">Back</span><span class="slot ctl"></span><span class="slot ctl"></span><span class="slot ctl"></span><span class="slot ctl">Page &rarr;</span></div>
+        <figcaption>How the travel menu is laid out. The top row is buttons, then the pink row, then your runes and folders (favorites first), then pages at the bottom.</figcaption>
+      </figure>
+      <ul class="howto">
+          <li><b>Sort</b> lets you pick the order, like A to Z, closest first, or oldest/newest discovered. It remembers your choice.</li>
+          <li><b>Filter</b> and <b>Search</b> help when you know a lot of runes. <b>Folders</b> keep them tidy, and favorites always stay at the top.</li>
+          <li><b>Settings</b> (on your own rune) lets you rename it, change its icon or seal it so nobody new can attune to it.</li>
+          <li><b>Journal</b> (or <code class="cmd">/gaterunes journal</code>) shows your travel milestones.</li>
+      </ul>
+      <h3>Styles</h3>
+      <p>Every rune can look completely different. Pick a style in the menu. Each one has its own shape and its own sounds when you leave and arrive.</p>
+      <ul class="tags"><li>Ancient monolith</li><li>Starfall obelisk</li><li>Verdant tree shrine</li><li>Blossom torii gate</li><li>Amethyst geode</li><li>Frost ice runestone</li><li>Ember brazier</li><li>Void pillar</li><li>Echo sculk gate</li><li>Pride flag</li><li>Trans spiral column</li><li>Lesbian sunset arch</li><li>Bi gem with moons</li><li>Pan lamp post</li><li>Nonbinary cairn</li><li>Ace card</li><li>Spooky gravestone</li><li>Winterfest tree</li><li>Springtide maypole</li></ul>
+    </div>
+  </section>
+  <section class="block guide" id="shops">
+    <div class="wrap">
+      <h2>Shops</h2>
+      <p class="lead">Our own shops. Put one on any shelf and sell your stuff, even while you're offline.</p>
+      <figure class="diagram shelf-demo">
+        <div class="shelf">
+          <div class="spot"><span class="item">Oak logs</span><span class="tag">4 for $10</span></div>
+          <div class="spot"><span class="item">Cake</span><span class="tag">$25</span></div>
+          <div class="spot"><span class="item">Elytra</span><span class="tag soldout">Sold out</span></div>
+        </div>
+        <figcaption>A shop shelf from the front. Each of the 3 spots shows the item it sells, with a little price tag under it.</figcaption>
+      </figure>
+      <h3>Opening a shop</h3>
+      <ol class="steps">
+          <li>Place a shelf on your own land.</li>
+          <li>Sneak + right-click it with an empty hand.</li>
+          <li>Pick <b>Shop</b> (everyone can buy) or <b>Storage</b> (only you).</li>
+          <li>Click the item you want to sell in your inventory. It goes in the first spot.</li>
+          <li>Set the price. It's money by default, but you can ask for any item instead, like raw gold or diamonds. You also pick how many you sell at once, like 4 logs for $10.</li>
+          <li>Put in your stock and you're open.</li>
+      </ol>
+      <h3>Running it</h3>
+      <ul class="howto">
+          <li>Right-click your own shop to open its menu. Click one of the 3 spots to fill it, change the price or take stock out. Click an empty spot and then an item in your inventory to sell something new there.</li>
+          <li>There's no limit on stock. A shop holds as much as you put in, so it works as storage too.</li>
+          <li><b>Earnings</b> is where your money or items from sales wait. Money goes straight to you, even when you're offline.</li>
+          <li><b>Customer view</b> shows your shop the way buyers see it.</li>
+          <li><b>Linked chests</b> (top-right button): click it, then right-click up to 8 chests or barrels close to the shop. Anything that lands in them and matches a spot moves onto the shelf by itself. Great with a farm and hoppers.</li>
+          <li>Switch between Shop and Storage any time with the top-left button. In Storage mode you right-click an item on the shelf to take a stack, or right-click holding the same item to put it all in.</li>
+      </ul>
+      <h3>Buying</h3>
+      <ul class="howto">
+          <li>Right-click an item on someone's shelf to buy one. Sneak + right-click to buy a whole stack.</li>
+          <li>Click the side of the shelf for a menu with all 3 items.</li>
+      </ul>
+      <h3>Closing</h3>
+      <ul class="howto">
+          <li>Nobody else can open or break your shop. To close it, take everything out first, then click <b>Close this shop</b> or break the shelf.</li>
+          <li><code class="cmd">/queershop</code> lists all your shops.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="block guide" id="money">
+    <div class="wrap">
+      <h2>Money and the bank</h2>
+      <p class="uses">Plugin: <a href="https://essentialsx.net/" target="_blank" rel="noopener">EssentialsX</a></p>
+      <p class="lead">Money is backed by raw gold, so it's always worth something.</p>
+      <ul class="howto">
+          <li><code class="cmd">/bank</code> turns your raw gold into money, and money back into raw gold. One raw gold is $10.</li>
+          <li><code class="cmd">/money</code> shows how much you have, <code class="cmd">/pay Name 50</code> sends someone money, and <code class="cmd">/baltop</code> shows who has the most.</li>
+          <li>When someone buys from your shop, the money goes straight to you, even if you're offline.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="block guide" id="ozzy">
+    <div class="wrap">
+      <h2>King Ozzy</h2>
+      <p class="lead">The king of the server. Bring him gold.</p>
+      <figure class="clip">
+        <video src="video/ozzy.mp4" poster="video/ozzy.jpg" autoplay muted loop playsinline></video>
+        <figcaption>King Ozzy looking around</figcaption>
+      </figure>
+      <ul class="howto">
+          <li>Ozzy is my cat, and I built him block by block. When you come close he turns his head to look at you, and every now and then he slaps his tail.</li>
+          <li>The floating book in front of him opens <b>King Ozzy's Treasury</b>. Offer raw gold there and you get money for it, same rate as the bank.</li>
+          <li>Right-click Ozzy to pet him. He purrs.</li>
       </ul>
     </div>
   </section>
@@ -99,45 +200,6 @@
       </ul>
     </div>
   </section>
-  <section class="block guide" id="ozzy">
-    <div class="wrap">
-      <h2>King Ozzy</h2>
-      <p class="lead">Ozzy is my cat. On the server he's a king, with a crown, a scepter and his own throne.</p>
-      <ul class="howto">
-          <li>Right-click him holding diamonds (or diamond blocks) to offer them. You get money for them, same rate as <code class="cmd">/bank</code>.</li>
-          <li>Sneak + right-click with diamonds to offer every diamond you have on you.</li>
-          <li>Sneak + right-click with an empty hand to pet him. He likes that.</li>
-      </ul>
-    </div>
-  </section>
-  <section class="block guide" id="shops">
-    <div class="wrap">
-      <h2>QueerShop (player shops)</h2>
-      <p class="lead">Our own shops. Put one on any shelf and sell your stuff, even while you're offline.</p>
-      <ul class="howto">
-          <li>Sneak + right-click a shelf with an empty hand, then click the item you want to sell in your inventory. You need to be allowed to build there, so do it on your own land.</li>
-          <li>Each shelf can sell 3 things, one in each spot. The items show up right on the shelf with the price under them.</li>
-          <li>Right-click your own shop to manage it. You can put stock in, take it out, change the price, and collect what you earned. Sell for money or for any item you want, like diamonds.</li>
-          <li>There's no limit on stock, so a shop works as storage too.</li>
-          <li><b>Customer view</b> shows you your shop the way buyers see it.</li>
-          <li><b>Buying:</b> right-click an item on someone's shelf to buy it. Sneak + right-click to buy a whole stack.</li>
-          <li>Nobody else can open or break your shop. To close it, take everything out first, then click <b>Close this shop</b> or break the shelf.</li>
-          <li><code class="cmd">/queershop</code> lists all your shops.</li>
-      </ul>
-    </div>
-  </section>
-  <section class="block guide" id="money">
-    <div class="wrap">
-      <h2>Money and the bank</h2>
-      <p class="uses">Plugin: <a href="https://essentialsx.net/" target="_blank" rel="noopener">EssentialsX</a></p>
-      <p class="lead">Money is backed by diamonds, so it's always worth something.</p>
-      <ul class="howto">
-          <li><code class="cmd">/bank</code> turns your diamonds into money, and money back into diamonds. One diamond is $10.</li>
-          <li><code class="cmd">/money</code> shows how much you have, <code class="cmd">/pay Name 50</code> sends someone money, and <code class="cmd">/baltop</code> shows who has the most.</li>
-          <li>When someone buys from your shop, the money goes straight to you, even if you're offline.</li>
-      </ul>
-    </div>
-  </section>
   <section class="block guide" id="shulkers">
     <div class="wrap">
       <h2>Shulker boxes</h2>
@@ -157,6 +219,7 @@
       <ul class="howto">
           <li><b>Trees:</b> chop one log and the whole tree comes down. Sneak while chopping if you only want to break that one block.</li>
           <li><b>Ores:</b> mine one ore and the whole vein breaks at once.</li>
+          <li>Mobs can't trample your farmland. You still can, so watch your step.</li>
       </ul>
     </div>
   </section>
@@ -167,6 +230,17 @@
       <ul class="howto">
           <li>Strip logs, turn logs into wood (bark on all sides), cut logs into planks, and cut planks into slabs and stairs. No wasted wood from crafting.</li>
           <li>Works for every kind of wood, including crimson, warped and bamboo.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="block guide" id="snow">
+    <div class="wrap">
+      <h2>Snow</h2>
+      <p class="lead">Cozy winter vibes, but only where you want them.</p>
+      <ul class="howto">
+          <li>In snowy biomes it always looks like it's snowing, and the snow and ice there never melt.</li>
+          <li>Don't want snow piling up on your land? Stand in your land and use <code class="cmd">/nosnow</code>. <code class="cmd">/nosnow golems</code> still lets snow golems leave their trails there.</li>
+          <li><code class="cmd">/snowfall</code> turns the always-snowing look off in your land, so you see the normal weather there.</li>
       </ul>
     </div>
   </section>
@@ -211,6 +285,7 @@
           <li><code class="cmd">/sethome</code>, <code class="cmd">/home</code>, <code class="cmd">/delhome</code> for your homes, and <code class="cmd">/spawn</code> to get back to spawn.</li>
           <li><code class="cmd">/tpa Name</code> asks to teleport to someone, <code class="cmd">/tpahere Name</code> asks them to come to you. They answer with <code class="cmd">/tpaccept</code> or <code class="cmd">/tpdeny</code>.</li>
           <li><code class="cmd">/back</code> takes you back to where you were, even where you died.</li>
+          <li><code class="cmd">/rename text</code> names the item in your hand for free, with colors and gradients if you like. <code class="cmd">/rename reset</code> takes the name off.</li>
           <li><code class="cmd">/msg Name hi</code> sends a private message, <code class="cmd">/r</code> replies.</li>
           <li><code class="cmd">/mail send Name text</code> leaves a message for someone who's offline.</li>
           <li><code class="cmd">/warp</code> lists the warps, <code class="cmd">/afk</code> marks you as away (you get an [AFK] tag in the tab list), and <code class="cmd">/helpop text</code> pings the admins.</li>
@@ -220,12 +295,12 @@
   <section class="block guide" id="extras">
     <div class="wrap">
       <h2>Extras</h2>
-      <p class="uses">Plugin: <a href="https://modrinth.com/plugin/creeper-guard" target="_blank" rel="noopener">CreeperGuard</a>, <a href="https://www.spigotmc.org/resources/discordsrv.18494/" target="_blank" rel="noopener">DiscordSRV</a>, <a href="https://modrinth.com/mod/emotecraft" target="_blank" rel="noopener">Emotecraft</a>, <a href="https://modrinth.com/mod/patpat" target="_blank" rel="noopener">PatPat</a>, <a href="https://modrinth.com/mod/armor-poser" target="_blank" rel="noopener">Armor Poser</a></p>
+      <p class="uses">Plugin: <a href="https://modrinth.com/plugin/creeper-guard" target="_blank" rel="noopener">CreeperGuard</a>, <a href="https://www.spigotmc.org/resources/discordsrv.18494/" target="_blank" rel="noopener">DiscordSRV</a>, <a href="https://modrinth.com/mod/patpat" target="_blank" rel="noopener">PatPat</a>, <a href="https://modrinth.com/mod/armor-poser" target="_blank" rel="noopener">Armor Poser</a></p>
       <p class="lead">Small things that make the server nicer.</p>
       <ul class="howto">
           <li>Creepers can't blow up your builds.</li>
           <li>Chat is linked with our Discord, so you can talk to people in game from Discord and the other way round. Applications happen in the Discord too.</li>
-          <li><b>Optional mods:</b> if you install Emotecraft you can do emotes, and with PatPat you can pat people and pets, and with Armor Poser you can pose armor stands. Nobody needs them to play, but they're cute.</li>
+          <li><b>Optional mods:</b> with PatPat you can pat people and pets, and with Armor Poser you can pose armor stands. Nobody needs them to play, but they're cute.</li>
       </ul>
     </div>
   </section>
